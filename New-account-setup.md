@@ -22,3 +22,11 @@ nvm install 22
 nvm install 24
 nvm install 24.6
 ```
+
+### ZSH
+
+Terminal -> Settings -> Profiles -> Basic -> Keyboard
+
+Add home -> CTRL-A
+
+Add end -> CTRL-E
