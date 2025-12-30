@@ -41,6 +41,7 @@ git config --global init.defaultbranch main
 ```
 mkdir ~/.nvm
 git clone https://github.com/nvm-sh/nvm.git ~/.nvm
+~/.nvm/install.sh
 # copy the bit into .zshrc
 source ~/.zshrc 
 nvm install 18
