@@ -1,6 +1,15 @@
-## Bootstrapping notes for a new OS X login
+I have written a version of this wiki at a handful of jobs now but I should really have a copy of my own to save effort recreating it between jobs from memory.
 
-### Git setup
+# How to set up a fresh macOS install, sans home-brew
+
+## Xcode CLI for compiling
+
+`xcode-select --install`
+
+
+## Git setup
+
+Requires xcode-select to have finished running
 
 ```
 git config --global user.name "Jason Marshall"
@@ -9,7 +18,7 @@ git config --global diff.algorithm histogram
 git config --global init.defaultbranch main
 ```
 
-### NVM 
+## NVM 
 
 ```
 mkdir ~/.nvm
@@ -23,7 +32,7 @@ nvm install 24
 nvm install 24.6
 ```
 
-### ZSH
+## ZSH
 
 Terminal -> Settings -> Profiles -> Basic -> Keyboard
 
