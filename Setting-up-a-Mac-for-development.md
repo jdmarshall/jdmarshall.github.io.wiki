@@ -4,6 +4,16 @@ I have written a version of this wiki at a handful of jobs now but I should real
 
 `xcode-select --install`
 
+This step will take some time and block progress on CLI setup, so let's work on other applications for a bit.
+
+## Install Browsers
+
+ - Chrome
+ - Firefox
+
+## Install your IDE
+
+This is your show, pick one. Or three.
 
 ## Git setup
 
