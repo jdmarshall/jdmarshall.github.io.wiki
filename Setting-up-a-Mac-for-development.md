@@ -36,6 +36,22 @@ git config --global diff.algorithm histogram
 git config --global init.defaultbranch main
 ```
 
+### GitHub/GitLab/Etc
+
+```
+ssh-keygen -t ed25519 -C "jdmarshall@users.noreply.github.com" -f ~/.ssh/github
+```
+
+edit ~/.ssh/config
+
+```
+Host github.com
+        User jdmarshall@users.noreply.github.com
+        IdentityFile ~/.ssh/github
+```
+
+Add github.pub to account configuration.
+
 ## ZSH
 
 Terminal -> Settings -> Profiles -> Basic -> Keyboard
@@ -53,7 +69,8 @@ git clone https://github.com/asdf-vm/asdf.git --branch v0.18.0 ~/.asdf
 cd ~/.asdf
 make
 
-#add asdf to your PATH in .zshrc
+#add asdf to your PATH in .zshrc:
+#export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
 source ~/.zshrc
 ```
 
@@ -98,3 +115,6 @@ export KERL_CONFIGURE_OPTIONS="--with-ssl=/usr/local/opt/openssl@3.5"
 asdf install erlang 28.3
 asdf install elixir 1.19.4-otp-28
 ```
+
+### Phoenix LiveView
+
