@@ -62,13 +62,9 @@ Add end -> CTRL-E
 
 ## asdf
 
-Install go CLI from https://go.dev/dl/
+Grab a release from https://github.com/asdf-vm/asdf/releases
 
 ```
-git clone https://github.com/asdf-vm/asdf.git --branch v0.18.0 ~/.asdf
-cd ~/.asdf
-make
-
 #add asdf to your PATH in .zshrc:
 #export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
 source ~/.zshrc
