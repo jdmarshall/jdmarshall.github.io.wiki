@@ -108,8 +108,8 @@ asdf plugin add erlang
 asdf plugin add elixir
 
 export KERL_CONFIGURE_OPTIONS="--with-ssl=/usr/local/opt/openssl@3.5"
-asdf install erlang 28.3
-asdf install elixir 1.19.4-otp-28
+asdf install erlang 27.2.1
+asdf install elixir 1.18.4-otp-27
 ```
 
 ### Phoenix LiveView
