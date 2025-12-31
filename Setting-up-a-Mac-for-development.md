@@ -118,3 +118,8 @@ asdf install elixir 1.19.4-otp-28
 
 ### Phoenix LiveView
 
+```
+#clone repository
+
+mix deps.get
+```
