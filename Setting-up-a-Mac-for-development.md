@@ -36,7 +36,30 @@ git config --global diff.algorithm histogram
 git config --global init.defaultbranch main
 ```
 
-## NVM 
+## ZSH
+
+Terminal -> Settings -> Profiles -> Basic -> Keyboard
+
+Add home -> CTRL-A
+
+Add end -> CTRL-E
+
+## asdf
+
+Install go CLI from https://go.dev/dl/
+
+```
+git clone https://github.com/asdf-vm/asdf.git --branch v0.18.0 ~/.asdf
+cd ~/.asdf
+make
+
+#add asdf to your PATH in .zshrc
+source ~/.zshrc
+```
+
+## NVM
+
+Alternatively you can use asdf to install these, if you're using other languages like Elixir
 
 ```
 mkdir ~/.nvm
@@ -51,10 +74,26 @@ nvm install 24
 nvm install 24.6
 ```
 
-## ZSH
+## Elixir, via asdf
 
-Terminal -> Settings -> Profiles -> Basic -> Keyboard
 
-Add home -> CTRL-A
+### But first, openSSL, arranged the way Erlang likes it
 
-Add end -> CTRL-E
+```
+git clone https://github.com/openssl/openssl.git
+cd openssl
+git checkout openssl-3.5
+/Configure shared --prefix=/usr/local/opt/openssl@3.5
+make
+make test
+```
+
+### Now back to asdf
+
+```
+asdf plugin add erlang
+asdf plugin add elixir
+
+export KERL_CONFIGURE_OPTIONS="--with-ssl=/usr/local/opt/openssl@3.5"
+asdf install erlang 28.3
+```
